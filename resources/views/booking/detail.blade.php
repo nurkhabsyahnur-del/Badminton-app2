@@ -122,12 +122,7 @@
                     <!-- Tab Content QRIS -->
                     <div class="tab-pane fade show active" id="content-qris" role="tabpanel">
                         <div class="p-3 border rounded-3 bg-light text-center">
-                            <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                <span class="badge bg-danger px-2 py-1">QRIS NASIONAL</span>
-                                <small class="text-muted fw-semibold">Gor Metro Badminton</small>
-                            </div>
-                            
-                            <div class="bg-white p-2 p-sm-3 rounded-3 d-inline-block shadow-sm border my-2" style="max-width: 270px; width: 100%;">
+                            <div class="bg-white p-3 rounded-3 d-inline-block shadow-sm border my-2" style="max-width: 240px; width: 100%;">
                                 <img src="{{ asset('images/qrisku.jpeg') }}" alt="QRIS Gor Metro Badminton" class="img-fluid rounded" style="width: 100%; height: auto; display: block; object-fit: contain;">
                             </div>
 
