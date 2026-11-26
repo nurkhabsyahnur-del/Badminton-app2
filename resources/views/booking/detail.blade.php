@@ -124,14 +124,20 @@
                         <div class="p-3 border rounded-3 bg-light text-center">
                             <div class="d-flex justify-content-between align-items-center mb-2 px-1">
                                 <span class="badge bg-danger px-2 py-1">QRIS NASIONAL</span>
-                                <small class="text-muted fw-semibold">GOR METRO BADMINTON</small>
+                                <small class="text-muted fw-semibold">Gor Metro Badminton</small>
                             </div>
                             
-                            <div class="bg-white p-3 rounded-3 d-inline-block shadow-sm border my-2">
-                                <img src="{{ asset('images/qris.png') }}" alt="QRIS GOR Metro Badminton" class="img-fluid" style="width: 220px; height: 220px; object-fit: contain;">
+                            <div class="bg-white p-2 p-sm-3 rounded-3 d-inline-block shadow-sm border my-2" style="max-width: 270px; width: 100%;">
+                                <img src="{{ asset('images/qrisku.jpeg') }}" alt="QRIS Gor Metro Badminton" class="img-fluid rounded" style="width: 100%; height: auto; display: block; object-fit: contain;">
                             </div>
 
                             <div class="mt-2 text-center">
+                                <div class="small text-muted mb-1">
+                                    <span class="fw-semibold text-dark">Nama Merchant:</span> Gor Metro Badminton
+                                </div>
+                                <div class="small text-muted mb-2">
+                                    <span class="fw-semibold text-dark">NMID:</span> <span class="font-monospace fw-semibold text-dark">ID1026648606295</span>
+                                </div>
                                 <span class="badge bg-success-subtle text-success border border-success-subtle small px-3 py-1 rounded-pill mb-2">
                                     <i class="bi bi-check2-circle me-1"></i>Mendukung Semua Bank & E-Wallet
                                 </span>
